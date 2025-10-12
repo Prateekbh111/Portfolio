@@ -81,6 +81,7 @@ export default function Navbar({ className }: { className?: string }) {
 								href="https://anturl.prateekbh111.in"
 								src="/temp.png"
 								description="A Web application that transform URLs into concise and shareable links."
+								isLive
 							/>
 						</div>
 					</MenuItem>
