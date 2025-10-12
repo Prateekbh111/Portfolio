@@ -1,7 +1,7 @@
 "use client";
 
 import { cn } from "@/utils/cn";
-import { HoveredLink, Menu, MenuItem, ProductItem } from "./ui/navbar-menu";
+import { Menu, MenuItem, ProductItem } from "./ui/navbar-menu";
 import { useState } from "react";
 import {
 	motion,
@@ -63,23 +63,23 @@ export default function Navbar({ className }: { className?: string }) {
 					<MenuItem setActive={setActive} active={active} item="Projects">
 						<div className="text-sm grid grid-cols-2 gap-5">
 							<ProductItem
-								title="Bingooo.site"
-								href="https://bingooo.site"
+								title="Bingo"
+								href="https://bingo.prateekbh111.in"
 								src="/Bingo.png"
 								description="A Real-time Multiplayer game platfrom using Next.js, websocket hosted on AWS EC2"
 								isLive
 							/>
 							<ProductItem
 								title="Chatwave"
-								href="https://prateekbh111-chatwave.vercel.app/"
+								href="https://chatwave.prateekbh111.in"
 								src="/ChatWave.png"
 								description="A Real-time chat application built using Next.js, Pusher and Redis"
 								isLive
 							/>
 							<ProductItem
-								title="MiniLink"
-								href="https://github.com/Prateekbh111/Minilink"
-								src="/MiniLink.png"
+								title="Antrl"
+								href="https://anturl.prateekbh111.in"
+								src="/temp.png"
 								description="A Web application that transform URLs into concise and shareable links."
 							/>
 						</div>

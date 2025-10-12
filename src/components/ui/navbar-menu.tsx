@@ -95,6 +95,8 @@ export const ProductItem = ({
 	return (
 		<Link
 			href={href}
+			target="_blank"
+			rel="noopener noreferrer"
 			className="flex p-2 rounded-lg space-x-2 hover:dark:bg-neutral-800 hover:bg-neutral-300 "
 		>
 			<div className="flex relative">
